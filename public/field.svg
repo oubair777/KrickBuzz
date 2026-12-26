@@ -1,0 +1,18 @@
+        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 260 240">
+          <g transform="rotate(23 130 120)" fill="none" stroke="#cafa6a">
+            <circle cx="130" cy="120" r="103" stroke-width="2" />
+            <circle cx="130" cy="120" r="91" stroke-dasharray="2 5" />
+            <ellipse cx="130" cy="120" rx="60" ry="82" />
+            <path d="M118 75h24v90h-24zM112 84h36m-36 72h36" />
+            <path
+              d="M130 153L185 41M130 153L50 85M130 153L211 157M130 153L74 202"
+              stroke-width="2"
+            />
+            <g fill="#cafa6a">
+              <circle cx="185" cy="41" r="5" />
+              <circle cx="50" cy="85" r="5" />
+              <circle cx="211" cy="157" r="5" />
+              <circle cx="74" cy="202" r="5" />
+            </g>
+          </g>
+        </svg>
